@@ -17,3 +17,6 @@ asserts `out_ready`.
 
 ## Files
 - `pipeline_reg.sv` – RTL implementation
+
+## AUTHOR
+Shaik Haseena 
